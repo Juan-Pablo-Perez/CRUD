@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ <style>
+    body { font-family: Arial, sans-serif; padding: 20px; }
+    input, button { margin: 5px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+    th, td { border: 1px solid #ccc; padding: 8px; text-align: left; }
+  </style>
+</head>
+<a href="/index.html">inicio</a>
+<h1>CRUD</h1>
+
+
+<input type="number" placeholder="ID" id="input_id">
+<input type="text" placeholder="Nombre" id="input_nom">
+<input type="text" placeholder="Apellido" id="input_ape">
+
+<button onclick="Crear()" id="btncre">Crear</button>
+<button onclick="Update()" id="btnact" style="display: none;">Actualizar</button>
+
+<ul id="formulario">
+
+</ul>
+    
+    <script src="/codigo/crud.js"></script>
+</body>
+</html>
